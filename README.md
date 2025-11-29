@@ -1,1 +1,1 @@
-# bilalhamidi1
+HB Trading Signal backend. Set JWT_SECRET env var before deploy. See schema.sql.
